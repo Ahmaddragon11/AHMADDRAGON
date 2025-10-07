@@ -1,0 +1,5 @@
+{
+  "name": "AI Minecraft Bedrock Mod Builder",
+  "description": "An autonomous AI developer that transforms user requests into working Minecraft Bedrock Addons (.mcaddon). The UI simulates the AI's thought process, from planning and generation to validation and packaging, providing a live progress log and a final downloadable addon file.",
+  "requestFramePermissions": []
+}
